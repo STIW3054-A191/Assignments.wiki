@@ -56,9 +56,10 @@ The submission must also follow the guideline below:
 
 1. Structure of your project.
 2. A quick review of the files.
-3. Example of the output.
-4. How to generate a class diagram using ObjectAid UML Explorer.
-5. How you upload files to your GitHub repo.
+3. How to generate a class diagram using ObjectAid UML Explorer.
+4. How you upload files to your GitHub repo.
+5. How you test the program/system
+6. Example of the output.
 
 ## EVALUATION:
 
@@ -76,7 +77,7 @@ No mark will be given for plagiarism activities.
 
 ## LATE SUBMISSION:
 
-Penalties will be given of each late submission.
+Penalties will be given for each late submission.
 
 
 ## Guide for References Using APA Style:
