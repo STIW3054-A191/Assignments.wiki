@@ -1,31 +1,34 @@
 # Guideline for Group Project 
->Due Date: 19 December 2019
+>Due Date: 3 January 2020
 
 ## INSTRUCTION:
 
 You are required to develop a real-time system using the Java programming language (Maven). The system should be able to:
 
 1. Get a list of repositories from Github Issues. Refer to the link below for the testing purpose.  
-   https://github.com/STIW3054-A191/Main-Issues/issues/1
+   https://github.com/STIW3054-A191/Assignments/issues/1
 
 2. Download all the repositories from the list to your computer/laptop using Java threads.
 
 3. Compile the Java program for each repository. If the Java program cannot be compiled, send the error messages to a log file. The name of the log file MUST follow the following format. 
 >MatricNo.log (Example: 123456.log)
 
-4. Generate software metrics using CKJM (https://www.spinellis.gr/sw/ckjm/) for each Java program and store the result in a text file. The name of the text file MUST follow the following format. 
+4. Run the program and store the output in a text file. The name of the output file MUST follow the following format. 
+>MatricNo.out (Example: 123456.out)
+
+5. Generate software metrics using CKJM (https://www.spinellis.gr/sw/ckjm/) for each Java program and store the result in a text file. The name of the text file MUST follow the following format. 
 >MatricNo.txt (Example: 123456.txt)
 
-5. Store the accumulative metrics for all the Java programs in MS Excel. The example of the reporting format is shown below:
+6. Store the accumulative metrics for all the Java programs in MS Excel. The example of the reporting format is shown below:
 
 | No. | Matric | Name                             | WMC  | DIT | NOC | CBO | RFC | LCOM |
 |-----|--------|----------------------------------|------|-----|-----|-----|-----|------|
 | 1   | 243147 | Yao Yangjian                     | 67   | 103 | xx  | xx  | xx  | xx   |
 | 2   | 245607 | Siti Nur Fatihah Binti Fauzi     | 203  | 59  | xx  | xx  | xx  | xx   |
 
-6. Generate a bar graph for each metric from the excel file and store all the graphs in a pdf file.
+7. Generate a bar graph for each metric from the excel file and store all the graphs in a pdf file.
 
-7. Calculate the execution time.
+8. Calculate the execution time.
 
 ## Keywords:
 Your program MUST apply at least __FIVE (5)__ keywords from the list below.
@@ -40,7 +43,16 @@ Your program MUST apply at least __FIVE (5)__ keywords from the list below.
 * Callable
 * Future
 
----
+## How to Run the program?
+
+To run the program, you must run java with the -jar flag, providing as its argument the location of the file `ProjectName.jar`. Next, you can specify as arguments the repositories you want to analyze.
+
+### Example:
+```
+java -jar /YourDirectory/ProjectName.jar repo1 
+java -jar /YourDirectory/ProjectName.jar repo1 repo2 repo3
+```
+
 ## SUBMISSION:
 
 The project must be submitted to the group’s repository based on the guideline below:
